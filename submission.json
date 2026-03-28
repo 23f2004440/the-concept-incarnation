@@ -1,0 +1,6 @@
+{
+  "prompt": "A high-resolution, realistic photograph of an ancient wooden floor loom in a sunlit workshop. On the loom is a partially finished grey textile with a consistent geometric pattern. In the center, the weaving becomes chaotic and structurally distorted as the threads have been meticulously and tightly woven around a small, random cluster of coarse debris and loose straw caught in the warp. This over-elaborate detailing of the debris has ruined the integrity of the fabric, making it lumpy and non-functional. No text, no diagrams, cinematic lighting, 8k.",
+  "model": "Gemini 3 Flash Image (Nano Banana 2)",
+  "concept": "overfitting",
+  "metaphor": "A weaver incorporating random debris into a tight weave; by perfectly matching the 'noise' of the debris, the fabric's general structure and utility are destroyed."
+}
